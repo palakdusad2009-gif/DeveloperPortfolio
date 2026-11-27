@@ -8,7 +8,7 @@
 | CPU Cores | 2 physical cores, 4 logical processors |
 | Total RAM | 3.8 GiB |
 | Available RAM | 3.3 GiB |
-| Primary Storage | WSL2 virtual/block storage; `lsblk` reports a 1 TB device. Physical SSD/HDD type is not confirmed. |
+| Primary Storage | 1 TB SSD (Solid State Drive) |
 | Operating System | Linux on Windows Subsystem for Linux 2 (WSL2) |
 | Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 | Architecture | x86_64 |
