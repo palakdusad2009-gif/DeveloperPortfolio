@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Palak Dusad
+Roll Number: 2601010143
+Date: Fri Nov 27 09:41:49 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
+Number of Logical CPUs: 4
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 3.8Gi
+Used Memory: 475Mi
+
+---------- TOP 3 PROCESSES BY CPU ----------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.3  24528 15444 ?        Ss   08:56   0:06 /sbin/init
+root         125  0.1  0.3  34688 11996 ?        Ss   08:56   0:02 /usr/lib/systemd/systemd-udevd
+root         556  0.0  0.0   3892  1568 ?        S    08:57   0:01 /init
+
+==========================================
+Report generated successfully.
+==========================================
