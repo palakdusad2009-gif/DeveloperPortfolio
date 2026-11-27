@@ -52,8 +52,7 @@ lscpu
 - Cores per socket: 2
 - Threads per core: 2
 - Hypervisor vendor: Microsoft
-
-**Screenshot:** [Insert screenshot of `lscpu` output here.]
+  
 
 ### B. `free -h`
 
@@ -85,7 +84,6 @@ free -h
 | Used Swap | 0 B |
 | Free Swap | 1.0 GiB |
 
-**Screenshot:** [Insert screenshot of `free -h` output here.]
 
 ### C. `lsblk`
 
@@ -114,7 +112,6 @@ lsblk
 
 **Note:** These are block devices visible inside WSL2. They should not automatically be treated as the physical storage configuration of the laptop.
 
-**Screenshot:** [Insert screenshot of `lsblk` output here.]
 
 ### D. `uname -a`
 
@@ -138,7 +135,6 @@ uname -a
 - Kernel: 6.18.58.1-microsoft-standard-WSL2
 - Architecture: x86_64
 
-**Screenshot:** [Insert screenshot of `uname -a` output here.]
 
 ## 5. Introduction to the Binary Number System
 
@@ -246,11 +242,6 @@ This practical improved my understanding of Linux commands, system resources, an
 
 ## 9. Screenshots and Evidence
 
-Attach the following terminal screenshots:
-
-1. `lscpu` command output.
-2. `free -h` command output.
-3. `lsblk` command output.
-4. `uname -a` command output.
+All the screenshots/pdf of screenshots will be added to screenshots directory.
 
 **End of Question 1.**
