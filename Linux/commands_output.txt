@@ -1,0 +1,67 @@
+===== ls -la ~ =====
+total 112
+drwxr-x--- 13 hp   hp    4096 Nov 27 09:07 .
+drwxr-xr-x  3 root root  4096 Nov  5 05:04 ..
+-rw-------  1 hp   hp   15656 Nov 26 16:09 .bash_history
+-rw-r--r--  1 hp   hp     220 Oct 10 06:03 .bash_logout
+-rw-r--r--  1 hp   hp    3771 Oct 10 06:03 .bashrc
+drwxr-x---  4 hp   hp    4096 Oct 10 06:05 .cache
+drwxr-x---  4 hp   hp    4096 Oct 10 07:17 .config
+drwxr-xr-x  7 hp   hp    4096 Nov 24 16:08 .git
+-rw-r--r--  1 hp   hp      89 Nov  6 13:42 .gitconfig
+-rw-r--r--  1 hp   hp      24 Nov  6 13:49 .gitgnore
+drwxr-xr-x  2 hp   hp    4096 Oct 10 06:05 .landscape
+-rw-------  1 hp   hp      20 Nov 26 04:22 .lesshst
+drwx------  3 hp   hp    4096 Oct 23 09:03 .local
+-rw-r--r--  1 hp   hp       0 Nov 27 08:56 .motd_shown
+-rw-r--r--  1 hp   hp     807 Oct 10 06:03 .profile
+drwxr-xr-x  8 hp   hp    4096 Nov 27 09:08 DeveloperPortfolio
+drwxr-xr-x  2 hp   hp    4096 Oct 23 10:18 Downloads
+-rw-r--r--  1 hp   hp     537 Oct 23 10:45 buggy_script.sh
+drwxr-xr-x  2 hp   hp    4096 Oct 23 10:01 cse103_backups
+drwxr-xr-x  4 hp   hp    4096 Nov 26 04:20 cse103_lab
+-rwxr-xr-x  1 hp   hp     411 Oct 23 11:06 defensive_script.sh
+drwxr-xr-x  3 hp   hp    4096 Nov 24 17:23 developer-portfolio
+-rwxr-xr-x  1 hp   hp     502 Oct 23 10:58 fixed_script.sh
+drwxr-xr-x  2 hp   hp    4096 Oct 30 10:05 folder
+-rw-r--r--  1 hp   hp    5645 Nov 24 07:56 users.json
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.3  0.3  24528 15444 ?        Ss   08:56   0:06 /sbin/init
+root           2  0.0  0.0   3820  2652 hvc0     Sl+  08:56   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   08:56   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  08:56   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          75  0.0  0.6  58868 24056 ?        S<s  08:56   0:00 /usr/lib/systemd/systemd-journald
+systemd+     112  0.0  0.3  22432 14444 ?        Ss   08:56   0:00 /usr/lib/systemd/systemd-resolved
+root         125  0.1  0.3  34688 11996 ?        Ss   08:56   0:02 /usr/lib/systemd/systemd-udevd
+root         176  0.0  0.0   2888  2012 ?        Ss   08:56   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         177  0.0  0.0   4472  3140 ?        Ss   08:56   0:00 /usr/sbin/cron -f -P
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         107G   99G  8.4G  93% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            1.9G   36K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  504K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             107G   99G  8.4G  93% /mnt/c
+D:\             340G  120M  340G   1% /mnt/d
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           387M   12K  387M   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       447Mi       3.3Gi       4.1Mi       167Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
