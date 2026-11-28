@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palak Dusad | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #172554, #2563eb);
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+            margin: 5px 0;
+        }
+
+        nav {
+            background: #0f172a;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 14px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #93c5fd;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: #1d4ed8;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 8px;
+        }
+
+        .about, .project, .education {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .project {
+            margin-bottom: 18px;
+        }
+
+        .project h3 {
+            color: #172554;
+            margin-bottom: 8px;
+        }
+
+        .project a, .contact a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .project a:hover, .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Palak Dusad</h1>
+        <p>B.Tech. Computer Science and Engineering (Core)</p>
+        <p>K.R. Mangalam University, Gurugram</p>
+        <p>Batch: 2026–2030</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- About Me -->
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about">
+                <p>
+                    Hello! I am Palak Dusad, a first-year B.Tech. student
+                    pursuing Computer Science and Engineering (Core) at
+                    K.R. Mangalam University.
+                </p>
+                <p>
+                    I am interested in programming, web development,
+                    UI/UX design, problem-solving, and emerging technologies.
+                    I enjoy learning new concepts and applying them through
+                    practical projects and collaborative activities.
+                </p>
+                <p>
+                    Currently, I am building my technical foundation through
+                    Python, Linux, Git, Bash scripting, and REST API projects.
+                </p>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education">
+                <h3>Bachelor of Technology (B.Tech.)</h3>
+                <p><strong>Course:</strong> Computer Science and Engineering (Core)</p>
+                <p><strong>University:</strong> K.R. Mangalam University, Gurugram</p>
+                <p><strong>Batch:</strong> 2026–2030</p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills">
+                <span class="skill">Python (Beginner)</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">Linux</span>
+                <span class="skill">Bash</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+                <span class="skill">REST APIs</span>
+                <span class="skill">JSON</span>
+                <span class="skill">curl</span>
+                <span class="skill">jq</span>
+                <span class="skill">Postman</span>
+                <span class="skill">Markdown</span>
+                <span class="skill">UI/UX Design</span>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="project">
+                <h3>DeveloperPortfolio</h3>
+                <p>
+                    A personal technical portfolio documenting my learning
+                    and practical work in computer science. It includes
+                    Linux documentation, Bash automation scripts, API
+                    interaction examples, and portfolio resources.
+                </p>
+                <p>
+                    <strong>Technologies:</strong> Linux, Bash, Git,
+                    GitHub, REST APIs, JSON
+                </p>
+                <a href="https://github.com/palakdusad2009-gif/DeveloperPortfolio"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project on GitHub →
+                </a>
+            </div>
+
+            <div class="project">
+                <h3>CSE103 – Lab 3</h3>
+                <p>
+                    Coursework project involving GitHub repository
+                    management, version control, collaboration, and
+                    API interaction.
+                </p>
+                <p><strong>Technologies:</strong> Python, Git, GitHub</p>
+                <a href="https://github.com/palakdusad2009-gif/cse103-lab-LAB3"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project on GitHub →
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <div class="contact">
+                <p>
+                    GitHub:
+                    <a href="https://github.com/palakdusad2009-gif"
+                       target="_blank" rel="noopener noreferrer">
+                        github.com/palakdusad2009-gif
+                    </a>
+                </p>
+
+                <p>
+                    LinkedIn:
+                    <a href="https://www.linkedin.com/in/palak-dusad-9b8a93430/"
+                       target="_blank" rel="noopener noreferrer">
+                        View LinkedIn Profile
+                    </a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Palak Dusad | Developer Portfolio</p>
+        <p>Learning, Building and Growing.</p>
+    </footer>
+
+</body>
+</html>
+
